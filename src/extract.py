@@ -1,6 +1,6 @@
 import pandas as pd
 
-def extract_data(file_path):
+def extract_data(file_path_here):
 
     print("Starting data extraction...")
 
@@ -8,7 +8,7 @@ def extract_data(file_path):
 
     print("Data extracted successfully!")
 
-    print(data.head())
+    print(data.head(5))
 
     return data
 
